@@ -1,0 +1,14 @@
+diff --git a/Controllers/SinowealthController/SinowealthKeyboard10cController/SinowealthKeyboard10cDevices.cpp b/Controllers/SinowealthController/SinowealthKeyboard10cController/SinowealthKeyboard10cDevices.cpp
+index 1111111..2222222 100644
+--- a/Controllers/SinowealthController/SinowealthKeyboard10cController/SinowealthKeyboard10cDevices.cpp
++++ b/Controllers/SinowealthController/SinowealthKeyboard10cController/SinowealthKeyboard10cDevices.cpp
+@@ -312,6 +312,9 @@ const sinowealth_device_map sinowealth_10c_keyboards{
+     {
+         0xA3, { "LEOBOG Hi75C Pro", leobog_hi75c_pro_layout },
+     },
++    {
++        0x9B, { "LEOBOG Hi75C", leobog_hi75c_pro_layout },
++    },
+     {
+         0x20, { "Redragon K686 Eisa Pro", redragon_k686_eisa_pro },
+     },
